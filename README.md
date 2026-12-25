@@ -24,4 +24,4 @@ Technologies Used
 - `restapp` – Handles REST API endpoints.
 
 ## Status
-In Development
+Complete
